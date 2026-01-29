@@ -1,0 +1,12 @@
+h1{
+    font-family: "Times New Roman", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    color: red;
+  }
+
+body{
+    background-image: url('images.jpg');
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
